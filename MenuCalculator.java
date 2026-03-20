@@ -46,9 +46,6 @@ if (choice >= 1 && choice <= 4) {
         result = num1 / num2;
     }
 }
-
-    System.out.println("Result: " + result);
-}
         else if (choice == 5) {
         System.out.println("Exiting program...");
         running = false;
